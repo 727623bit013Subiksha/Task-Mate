@@ -50,6 +50,7 @@ Managing daily tasks can become difficult when users rely on multiple apps or tr
 
 ## 🖼️ Screenshots
 
+![TaskMate](https://github.com/user-attachments/assets/f3c11ee4-d949-4d79-9ef5-be560a62fd9e)
 
 ![Login Screen](https://github.com/user-attachments/assets/9f709fd5-2f0c-4a8e-b6d8-b25358239bc0)
 
